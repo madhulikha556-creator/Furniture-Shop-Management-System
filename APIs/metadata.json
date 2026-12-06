@@ -1,0 +1,6 @@
+{
+  "name": "FurniFlow",
+  "description": "Manage Smarter. Furnish Better. Web-based Furniture Shop Management System for managing furniture catalog, customer records, inventory stock, order processing, and automated INR billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
